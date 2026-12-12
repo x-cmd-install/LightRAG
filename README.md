@@ -14,12 +14,12 @@ x install LightRAG
 
 ## Code insight
 
-Total: **458,648** lines of code across **1454** files in the top 5 languages.
+Total: **460,901** lines of code across **1458** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 413,185 | 38,067 | 69,562 | 1130 |
-| Tsx | 16,160 | 3,143 | 2,073 | 123 |
+| Python | 415,337 | 38,275 | 69,808 | 1134 |
+| Tsx | 16,261 | 3,173 | 2,088 | 123 |
 | TypeScript | 12,409 | 4,534 | 2,029 | 140 |
 | Json | 7,353 | 0 | 3 | 38 |
 | Sh | 7,324 | 779 | 1,241 | 23 |
@@ -33,26 +33,26 @@ Total: **458,648** lines of code across **1454** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.5.9rc2` (2026-12-09)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-12
 
 ## Popularity
 
-- **Stars**: 41,117 · **Forks**: 5,896 · **Open issues**: 1,835 · **Contributors**: 420
+- **Stars**: 41,130 · **Forks**: 5,901 · **Open issues**: 1,838 · **Contributors**: 423
 
 ## Totals (cumulative)
 
-- **Releases**: 88 · **Merged PRs**: 2440 · **Open PRs**: 46 · **Closed issues**: 1645 · **Open issues**: 190 · **Commits**: 13837
+- **Releases**: 88 · **Merged PRs**: 2462 · **Open PRs**: 43 · **Closed issues**: 1650 · **Open issues**: 188 · **Commits**: 13933
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 5 | 535 | 19 | 163 | 15 | 3411 |
-| last60d | 2026-10-12 | 5 | 623 | 23 | 183 | 18 | 3791 |
-| 90d | 2026-09-12 | 5 | 763 | 31 | 222 | 30 | 4454 |
-| last180d | 2026-06-14 | 13 | 1133 | 43 | 334 | 48 | 7156 |
-| 360d | 2025-12-16 | 28 | 1558 | 44 | 436 | 94 | 9940 |
-| last720d | 2024-12-21 | 83 | 2336 | 46 | 1276 | 189 | 12998 |
+| 30d | 2026-11-12 | 5 | 540 | 16 | 167 | 13 | 3554 |
+| last60d | 2026-10-13 | 5 | 642 | 20 | 185 | 15 | 3934 |
+| 90d | 2026-09-13 | 5 | 780 | 28 | 225 | 27 | 4597 |
+| last180d | 2026-06-15 | 12 | 1154 | 40 | 338 | 46 | 7299 |
+| 360d | 2025-12-17 | 28 | 1580 | 41 | 441 | 92 | 10083 |
+| last720d | 2024-12-22 | 83 | 2358 | 43 | 1281 | 187 | 13093 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for LightRAG lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:02:43Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:13:59Z._
