@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.5.9rc2"
   latestRelease: "v1.5.9rc2"
   latestPrerelease: "v1.5.7rc1"
-  collectedAt: 2027-01-01T07:12:15Z
+  collectedAt: 2027-01-02T06:43:33Z
 timeline:
   created: 2024-10-02
   lastCommit: 2026-12-25
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-12-09
   lastPrerelease: 2026-08-17
 popularity:
-  star: 41407
+  star: 41424
   watcher: 221
-  fork: 6043
+  fork: 6052
   release: 88
   contributor: 452
-  pullRequest: 3571
-  issue: 1940
+  pullRequest: 3584
+  issue: 1941
 language:
   Python: 21082897
   TypeScript: 1563023
@@ -35,63 +35,63 @@ language:
 totalBytes: 23012865
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 2
-    mergedPR: 424
-    openPR: 279
-    closedIssue: 116
-    openIssue: 58
+    mergedPR: 407
+    openPR: 291
+    closedIssue: 110
+    openIssue: 59
     commit: 2280
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 5
-    mergedPR: 816
-    openPR: 286
+    mergedPR: 814
+    openPR: 299
     closedIssue: 225
-    openIssue: 62
+    openIssue: 63
     commit: 4921
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 5
-    mergedPR: 860
-    openPR: 289
+    mergedPR: 859
+    openPR: 302
     closedIssue: 248
-    openIssue: 69
+    openIssue: 70
     commit: 5024
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 11
-    mergedPR: 1321
-    openPR: 306
+    mergedPR: 1315
+    openPR: 319
     closedIssue: 382
     openIssue: 87
     commit: 8128
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 26
     mergedPR: 1750
-    openPR: 307
+    openPR: 320
     closedIssue: 497
     openIssue: 115
     commit: 10998
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 80
-    mergedPR: 2534
-    openPR: 309
-    closedIssue: 1314
-    openIssue: 221
-    commit: 13744
+    mergedPR: 2531
+    openPR: 322
+    closedIssue: 1313
+    openIssue: 222
+    commit: 13737
 total:
   release: 88
   mergedPR: 2664
-  openPR: 309
+  openPR: 322
   closedIssue: 1718
-  openIssue: 222
+  openIssue: 223
   commit: 14695
 ---
 path: /home/runner/.x-repo/github.com/HKUDS/LightRAG
-collectedAt: 2027-01-01T07:12:33Z
+collectedAt: 2027-01-02T06:44:21Z
 loc:
   Python:
     code: 434069
